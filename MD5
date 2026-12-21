@@ -1,7 +1,7 @@
-5bd7d87951914a7bf4abc6fe0a9ec590 *DESCRIPTION
+0de2b50d93355f797799bad39fff0468 *DESCRIPTION
 b9eaf22b4c94aa4c7a069735fe6167ee *LICENSE
 5cc9dd89e1e29b0e2d73819a4263d477 *NAMESPACE
-608fa71f33e40a265c807ca551a3580e *NEWS.md
+cd390dc681e75d930c5352cae6d35e6c *NEWS.md
 5cec960fffdc64235cce902086771173 *R/check_survey.R
 ea970f69801f5874f38b2506985619fe *R/detect.R
 0948197c3f563944fe9e01423bdf03eb *R/key.R
@@ -9,13 +9,13 @@ ea970f69801f5874f38b2506985619fe *R/detect.R
 1bd8ed745704b176cc0c295a70b2b3b7 *R/mask.R
 8e0462172775d6dd7e6371425ea44efd *R/mask_survey.R
 eb8dbf6b41d3a7fcbb253643f4a7bb3b *R/output.R
-82b3421e76826c96a99b4e5ef576809e *R/read_write.R
+ee6706478a09fc78907c3d12d2337e84 *R/read_write.R
 b79fd3acfe7dc6a42b3959e9c196554c *R/reidentify.R
 6a1e7fd965eab6842b57a918aefa922a *R/scan_text.R
 50097174c7502f8d39bc0a6d4d13c167 *R/timestamp.R
 2f2b7982c702cfe19421c0520078acba *R/verify_report.R
 b5adb77f82d40c42d820b14fbdca61a8 *R/zzz.R
-0b6acfd6eb20e72bc3fcda2bcab2f3d8 *README.md
+6a7383ef4b7469111d960ea3dc3f7b65 *README.md
 a5d15a35fdc0dd52fe6b86f7c95c45f1 *inst/WORDLIST
 6bcb6bc3ea7f1559f1893a5654d0df18 *inst/extdata/example_survey.csv
 e1df0ad592cc87de28f7c789db44607e *man/check_survey.Rd
